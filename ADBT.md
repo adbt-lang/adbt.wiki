@@ -156,7 +156,7 @@ Line break: editor-dependent
 
 ### ⚡ Statements
 
-##### `header`
+#### `header`
 
 > Imports a header file.
 
@@ -402,7 +402,7 @@ Placeholders for meta variables have the following syntax `{placeholder}`.
 
 <br>
 
-#### Available meta variables
+##### Available meta variables
 
 #### `title: string`
 
