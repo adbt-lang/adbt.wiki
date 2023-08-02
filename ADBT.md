@@ -15,6 +15,7 @@
   - [Statements](#-statements)
     - [header](#header)
     - [include](#include)
+    - [export](#export)
     - [nl](#nl)
   - [Strings](#%EF%B8%8F-strings)
   - [Comments](#-comments)
@@ -256,6 +257,44 @@ It should **not** include any metadata - that should be included via the [`heade
 It can contain any valid filter rules and comments.
 
 ❗Path to the filter list file to include can be either relative or absolute but must be enclosed within single quotes. Failing to do so, will produce a fatal error.
+
+<br>
+
+#### `export`
+
+> Exports the compiled filter list to a file.
+
+<br>
+
+Accepts: `path: string`
+
+<br>
+
+Example:
+
+`template.adbt`
+```shell
+include './rules/domains.txt'
+include './rules/cosmetic.txt'
+include './rules/query.txt'
+
+export './my-filter.txt'
+```
+
+<br>
+
+`my-filter.txt`
+```adblock
+||somedomain1.com^
+||somedomain2.com^
+||somedomain3.com^
+##.someclass1
+##.someclass2
+query=
+another-query=
+```
+
+❗Path of the file to export to must be enclosed within single quotes. Failing to do so, will produce a fatal error.
 
 <br>
 
